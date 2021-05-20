@@ -1,0 +1,1 @@
+A systematic unit called node for blockchain cryptocurrency. Allows user connection to a wallet address and a pool address unit connecting followed with hash payments. Connection is referred with digital trends that connect unit process surrounded features followed with port import out port features.
